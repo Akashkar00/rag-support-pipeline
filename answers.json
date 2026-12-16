@@ -1,0 +1,66 @@
+[
+  {
+    "query_id": "Q1",
+    "question": "My withdrawal is pending for a long time. Can support approve it manually?",
+    "retrieved_doc_ids": [
+      "D2",
+      "D1",
+      "D5"
+    ],
+    "answer": "Withdrawals may be placed into manual review when account verification is incomplete or unusual activity is detected. [D2] Support agents cannot bypass a manual review. [D2] Users should be asked to wait for the compliance team to finish the review. [D2]",
+    "citations": [
+      "D2"
+    ],
+    "used_fallback": false,
+    "fallback_reason": null,
+    "validation_passed": true
+  },
+  {
+    "query_id": "Q2",
+    "question": "I uploaded a screenshot of my bank app as proof of address. Is that acceptable?",
+    "retrieved_doc_ids": [
+      "D4",
+      "D1",
+      "D5"
+    ],
+    "answer": "Accepted proof of address documents include utility bills and bank statements dated within the last 6 months. [D4] Screenshots are not accepted. [D4] The name and address must be clearly visible. [D4]",
+    "citations": [
+      "D4"
+    ],
+    "used_fallback": false,
+    "fallback_reason": null,
+    "validation_passed": true
+  },
+  {
+    "query_id": "Q3",
+    "question": "What leverage do you offer on forex?",
+    "retrieved_doc_ids": [
+      "D5",
+      "D1",
+      "D3"
+    ],
+    "answer": "Leverage limits depend on jurisdiction, account type, and instrument category. [D5] Support should not state a single universal leverage value unless it is explicitly present in the policy document for that user segment. [D5]",
+    "citations": [
+      "D5"
+    ],
+    "used_fallback": false,
+    "fallback_reason": null,
+    "validation_passed": true
+  },
+  {
+    "query_id": "Q4",
+    "question": "I lost access to my email and cannot reset my password. What should I do?",
+    "retrieved_doc_ids": [
+      "D1",
+      "D4",
+      "D3"
+    ],
+    "answer": "If a user cannot log in, they can reset their password from the login page. [D1] Password reset links expire after 30 minutes. [D1] If the user no longer has access to their email, support must verify identity before updating the email address. [D1]",
+    "citations": [
+      "D1"
+    ],
+    "used_fallback": false,
+    "fallback_reason": null,
+    "validation_passed": true
+  }
+]
